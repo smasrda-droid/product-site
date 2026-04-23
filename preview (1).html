@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Блискавкоприймач OBO Bettermann</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f5f7;
+}
+
+.header {
+    background: #ff6d00;
+    color: white;
+    padding: 12px 20px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    display: flex;
+    gap: 40px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Галерея */
+.gallery {
+    width: 45%;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+/* Правая часть */
+.info {
+    width: 55%;
+}
+
+h1 {
+    font-size: 22px;
+}
+
+.code {
+    color: gray;
+    font-size: 14px;
+}
+
+.price {
+    font-size: 32px;
+    color: #e53935;
+    margin: 20px 0;
+}
+
+.buy {
+    background: #ff6d00;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buy:hover {
+    background: #e65100;
+}
+
+.specs {
+    margin-top: 20px;
+}
+
+.spec-row {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    padding: 8px 0;
+}
+
+/* вкладки */
+.tabs {
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.tab-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    background: #ddd;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.tab-btn.active {
+    background: #ff6d00;
+    color: white;
+}
+
+.tab-content {
+    background: white;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">Епіцентр — інтернет-магазин</div>
+
+<div class="container">
+
+    <div class="gallery card">
+        <img src="https://via.placeholder.com/500x500" alt="">
+    </div>
+
+    <div class="info card">
+        <h1>
+            Блискавкоприймач звужений OBO Bettermann 
+            101 VL1500 Ø10/16 мм 1,5 м алюміній
+        </h1>
+
+        <div class="code">Код товару: 5401980</div>
+
+        <div class="price">935 ₴</div>
+
+        <div class="buy">Купити</div>
+
+        <div class="specs">
+            <div class="spec-row"><span>Матеріал</span><span>Алюміній</span></div>
+            <div class="spec-row"><span>Довжина</span><span>1.5 м</span></div>
+            <div class="spec-row"><span>Діаметр</span><span>10/16 мм</span></div>
+            <div class="spec-row"><span>Країна</span><span>Німеччина</span></div>
+        </div>
+    </div>
+
+</div>
+
+<div class="tabs">
+    <div class="tab-buttons">
+        <div class="tab-btn active" onclick="openTab(1)">Опис</div>
+        <div class="tab-btn" onclick="openTab(2)">Характеристики</div>
+    </div>
+
+    <div class="tab-content" id="tab1">
+        Блискавкоприймач використовується в системах блискавкозахисту.
+        Має звужений кінець для покращення монтажу.
+    </div>
+
+    <div class="tab-content" id="tab2" style="display:none;">
+        Виробник: OBO Bettermann<br>
+        Тип: блискавкоприймач<br>
+        Стандарт: DIN EN
+    </div>
+</div>
+
+<script>
+function openTab(tab) {
+    document.getElementById('tab1').style.display = tab === 1 ? 'block' : 'none';
+    document.getElementById('tab2').style.display = tab === 2 ? 'block' : 'none';
+
+    document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.tab-btn')[tab-1].classList.add('active');
+}
+</script>
+
+</body>
+</html>
