@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Блискавкоприймач OBO Bettermann</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    display: flex;
+    gap: 40px;
+}
+
+/* Левая часть */
+.gallery img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Правая часть */
+.product-info {
+    flex: 1;
+}
+
+h1 {
+    font-size: 22px;
+}
+
+.price {
+    font-size: 28px;
+    color: #e53935;
+    margin: 20px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #ff6d00;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #e65100;
+}
+
+/* характеристики */
+.specs {
+    margin-top: 20px;
+}
+
+.specs div {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+    padding: 8px 0;
+}
+
+/* описание */
+.description {
+    max-width: 1100px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Фото -->
+    <div class="gallery">
+        <img src="https://via.placeholder.com/400x400" alt="товар">
+    </div>
+
+    <!-- Инфо -->
+    <div class="product-info">
+        <h1>
+            Блискавкоприймач звужений OBO Bettermann 
+            101 VL1500 Ø10/16 мм 1.5 м
+        </h1>
+
+        <div class="price">935 ₴</div>
+
+        <a href="#" class="btn">Купить</a>
+
+        <div class="specs">
+            <div><span>Материал</span><span>Алюминий</span></div>
+            <div><span>Длина</span><span>1500 мм</span></div>
+            <div><span>Диаметр</span><span>10/16 мм</span></div>
+            <div><span>Страна</span><span>Германия</span></div>
+        </div>
+    </div>
+
+</div>
+
+<!-- Описание -->
+<div class="description">
+    <h2>Описание</h2>
+    <p>
+        Блискавкоприймач предназначен для систем молниезащиты.
+        Подходит для ветровых нагрузок по стандарту DIN EN 1991-1-4.
+        Последний метр стержня сужается с 16 мм до 10 мм.
+    </p>
+</div>
+
+</body>
+</html>
